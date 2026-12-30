@@ -4,7 +4,7 @@ A Fabric client mod for Minecraft Java 1.21.11: HUD, menus, themes, performance 
 
 **[Download the newest version](https://github.com/Compet3nce-Cloud/competent-client-1.21.11/releases/latest)** · [What changed](CHANGELOG.md)
 
-For another Minecraft version: [Competent Client for 26.2](https://github.com/Compet3nce-Cloud/competent-client)
+For another Minecraft version: [Competent Client for 26.2](https://github.com/Compet3nce-Cloud/competent-client-26.2)
 
 ## Install
 1. Make a Fabric profile for Minecraft 1.21.11 with [Fabric API](https://modrinth.com/mod/fabric-api) in it.
