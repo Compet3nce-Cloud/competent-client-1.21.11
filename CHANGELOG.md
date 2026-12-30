@@ -2,6 +2,13 @@
 
 A big update raises the second number, a small one the third.
 
+## 1.11.0 - 2026-12-30
+- New application PvP Kit Editor: make as many kits as you like, with names, categories, favorites and a search. Turn it on under Mods, then open it under Applications.
+- Edit a kit like your inventory: drag, swap, split and merge, armor and offhand, right-click menus, undo and redo.
+- Every item of the game, by name or ID, with its enchantments, name, lore, potion effects, fireworks, attributes, armor trims, durability and more.
+- Nine presets to start from: Axe PvP, Boxing, Build UHC, Crystal PvP, Custom, Pot PvP, SMP PvP, Sword PvP and UHC. Your own kits can be presets, too.
+- Kits are saved by themselves, each with a backup, and can be exported and imported as files.
+- "Load" puts a kit into your inventory, only in creative mode or in your own world with cheats.
 ## 1.1.0 - 2026-12-30
 - Video calls are smooth: 60 pictures a second instead of 10, with much less delay. When the game gets too slow for that, it sends fewer for a while; on a slow line the picture gets less sharp instead of jerky. Both need this version.
 - New phone app Games: chess and tic-tac-toe with a friend. Games are saved, so you can go on another day.
