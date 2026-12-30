@@ -2,6 +2,14 @@
 
 A big update raises the second number, a small one the third.
 
+## 1.12.1 - 2026-12-30
+- New loading screen when the game starts: the logo draws itself, with the progress bar below.
+- A theme you added yourself with the + tile now also shows on the loading screen, behind the logo.
+- The Black Hole theme is gone, and nothing is downloaded before the first start any more. If you used it, your menus go back to Vanilla; all your other settings stay.
+- One Microphone page with everything for your microphone, one click away from a call and on the phone.
+- The phone can be used beside your inventory, chests and other containers.
+- Better noise suppression for voice chat and calls: Off, Normal or Strong.
+
 ## 1.11.1 - 2026-12-30
 - The PvP Kit Editor is only there in creative mode with operator rights. Otherwise it is in no list, no search, and its key does nothing. Your kits and settings stay.
 - If you lose creative mode or operator rights while it is open, it closes and saves your kit.
