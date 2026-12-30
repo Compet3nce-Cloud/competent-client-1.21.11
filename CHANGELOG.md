@@ -2,6 +2,10 @@
 
 A big update raises the second number, a small one the third.
 
+## 1.11.1 - 2026-12-30
+- The PvP Kit Editor is only there in creative mode with operator rights. Otherwise it is in no list, no search, and its key does nothing. Your kits and settings stay.
+- If you lose creative mode or operator rights while it is open, it closes and saves your kit.
+- Kits can no longer be edited from the main menu or loaded in survival.
 ## 1.11.0 - 2026-12-30
 - New application PvP Kit Editor: make as many kits as you like, with names, categories, favorites and a search. Turn it on under Mods, then open it under Applications.
 - Edit a kit like your inventory: drag, swap, split and merge, armor and offhand, right-click menus, undo and redo.
