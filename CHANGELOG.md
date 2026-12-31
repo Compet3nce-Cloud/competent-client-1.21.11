@@ -2,6 +2,24 @@
 
 A big update raises the second number, a small one the third.
 
+## 1.13.1 - 2026-12-31
+- New mod Replay: record a world or server and watch it again. List with rename and delete, pause, speed from 0.1x to 8x, a timeline to jump in, free camera, your own view, camera points for smooth flights with zoom, and videos as mp4.
+- Limits of Replay for now: videos have no sound, are as big as the game window and show no HUD or hand, the camera can't roll, and a replay only plays in the Minecraft version it was recorded in.
+- New mod Area highlights: mark a box in the world with a name, a color and an opacity, without a beam. Put areas into groups and switch a whole group on or off. Saved for each world, server and dimension.
+- New mod Redstone: signal strength on the dust, delays of repeaters, mode and output of comparators, what a container gives a comparator, dust colors and fewer particles.
+- New mod Item effects: your own names and colors for items, enchantments and effects, and levels as numbers, Roman numerals or stars. Only you see them.
+- Inspector is now called Jade. Your settings stay.
+- Animated names, in Nametags and wherever names are styled: Breathe, Glint, Rainbow, Typing and Wave.
+- Ten more ways for the mods to look: Look editor > Mods view.
+- Rest the mouse on a mod and a short text says what it does. It can be turned off in the Look editor.
+- Wardrobe, next to Themes and Emotes: capes, skins and shields in one menu.
+- Click a player's name in the chat for a clearer profile: more about them, and add friend, message, call, copy name, mute and block.
+- Voice groups can be open, closed (on invitation or request) or private with a password, with a list, members and invitations. Everybody in such a group needs this version.
+- The phone's browser keeps you signed in, shows checks of websites so that you can do them yourself, opens a page in your normal browser when a site refuses, and has "Try again" when something fails. A page that crashes comes back by itself.
+- The phone has the same size on every screen and GUI scale, with a size setting and more options for its look.
+- A Guide on the phone explains video calls, the microphone and everything else.
+- A key of its own gives the mouse back to the phone while it stays on the screen.
+- New mods are off until you turn them on.
 ## 1.12.1 - 2026-12-30
 - New loading screen when the game starts: the logo draws itself, with the progress bar below.
 - A theme you added yourself with the + tile now also shows on the loading screen, behind the logo.
