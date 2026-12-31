@@ -2,6 +2,12 @@
 
 A big update raises the second number, a small one the third.
 
+## 1.13.11 - 2026-12-31
+- The World map can take over maps and waypoints from Xaero's World Map, Xaero's Minimap and JourneyMap: Mods > World map > Import maps.
+- It finds the worlds and servers of these mods in your game folder and your other profiles, or in a folder you choose. Import the map, the waypoints or both, with all dimensions and cave layers.
+- Only gaps are filled: what you explored yourself stays, and waypoints you already have are left out. The files of the other mods are only read.
+- The last three imports of a world can be undone.
+
 ## 1.13.1 - 2026-12-31
 - New mod Replay: record a world or server and watch it again. List with rename and delete, pause, speed from 0.1x to 8x, a timeline to jump in, free camera, your own view, camera points for smooth flights with zoom, and videos as mp4.
 - Limits of Replay for now: videos have no sound, are as big as the game window and show no HUD or hand, the camera can't roll, and a replay only plays in the Minecraft version it was recorded in.
