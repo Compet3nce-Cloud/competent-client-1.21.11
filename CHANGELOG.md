@@ -2,6 +2,15 @@
 
 A big update raises the second number, a small one the third.
 
+## 1.14.12 - 2027-01-01
+- Anvil tweaks has a new, cleaner layout. Nothing covers the anvil any more: you type in Minecraft's own name field, and everything else is in boxes beside it.
+- Colors and styles for item names: Minecraft's 16 colors, bold, italic, underline, strikethrough and obfuscated, with a live preview. They go on the letters you mark, or from the cursor on. Typing or pasting § codes works too.
+- Colors and styles stay on the item in your own worlds. Servers only take plain letters, so there the plain name is sent and a short note says so.
+- Codes don't count toward the 50 letters.
+- Undo also takes back colors and styles. Saved and last names keep their look.
+- The cost box only shows what Minecraft doesn't: the parts of the cost, and the levels you have left or still need.
+- In small windows the boxes get narrower and scroll.
+- The option "Wide name field" is gone, "Colours and styles" is new.
 ## 1.14.11 - 2027-01-01
 - Names really move now: Bounce, Flip, Pulse, Shake, Swing, Typewriter, Wave and Wobble, with speed and strength. In Nametags for your name and for others; friends with the client see yours. It goes together with the color animations, which are still there.
 - Item effects can move item names the same way.
