@@ -2,6 +2,9 @@
 
 A big update raises the second number, a small one the third.
 
+## 1.14.13 - 2027-01-01
+- The Applications page scrolls with the mouse wheel and has a scrollbar, so every application can be reached in small windows and with large text.
+
 ## 1.14.12 - 2027-01-01
 - Anvil tweaks has a new, cleaner layout. Nothing covers the anvil any more: you type in Minecraft's own name field, and everything else is in boxes beside it.
 - Colors and styles for item names: Minecraft's 16 colors, bold, italic, underline, strikethrough and obfuscated, with a live preview. They go on the letters you mark, or from the cursor on. Typing or pasting § codes works too.
