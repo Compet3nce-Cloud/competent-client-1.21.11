@@ -2,6 +2,15 @@
 
 A big update raises the second number, a small one the third.
 
+## 1.14.11 - 2027-01-01
+- Names really move now: Bounce, Flip, Pulse, Shake, Swing, Typewriter, Wave and Wobble, with speed and strength. In Nametags for your name and for others; friends with the client see yours. It goes together with the color animations, which are still there.
+- Item effects can move item names the same way.
+- New Names editor in Item effects: pick any item, a kind of gear such as all swords, an enchantment or a potion effect, and give it a name, color, animation, movement, bold or italic, with a live preview. {item} in a name stands for the real one. Only you see it: the item, the anvil and servers keep the real name.
+- New mod Anvil tweaks: a wide field for the name, all of it marked when you put an item in, a count of letters, and buttons for the real name, undo and big or small letters. Beside the anvil are your saved names, the last ones you used and signs to put in.
+- Anvil tweaks also shows what the work costs, part by part: the new name, repair and enchanting, earlier work, how many levels you have left or still need, and why something is too expensive.
+- Survival tweaks shows whether villagers can breed, and if not, why: a baby, waiting, asleep, not enough food, no free bed or no partner near. In your own worlds this is exact. Servers don't tell all of it, so there it shows what can be seen, with ~ for an estimate.
+- The times over villagers and animals can now be seen through glass.
+- Anvil tweaks is off until you turn it on.
 ## 1.13.11 - 2026-12-31
 - The World map can take over maps and waypoints from Xaero's World Map, Xaero's Minimap and JourneyMap: Mods > World map > Import maps.
 - It finds the worlds and servers of these mods in your game folder and your other profiles, or in a folder you choose. Import the map, the waypoints or both, with all dimensions and cave layers.
